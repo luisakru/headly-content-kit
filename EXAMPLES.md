@@ -46,3 +46,7 @@ Translate his mechanics, e.g.:
 - The clean beige Headly style with the cute brain drawing for FUNNY or INFO posts. Ever.
 - Slogans and self-help lines ("migraine but make it Berlin", "I built an app for the worst version of me", "usually back after the triptan").
 - Lists of facts without faces. Explaining the joke.
+- Hook about a setting the slides aren't about (the 'dancefloor at 3am' hook on a facts post). Keep the hook general or match it.
+- Cute-clever phrasing like 'my senses doing a group project'. Plainer is cooler: 'wait. SMELL??'
+- A fact the viewer can't get in 1 second (the 'track 10, still as loud' slide confused Lu). Use an everyday picture everyone knows and say the fact plainly.
+- Inventing scenes from Lu's life that aren't in LU'S STORY (e.g. 'the brunch I left at 11').
