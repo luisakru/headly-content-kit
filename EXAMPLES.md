@@ -1,0 +1,46 @@
+# What Lu wants: read this before every post
+
+Reference: the Instagram account @dangarten (Berlin). Lu shared 14 of his slides. They are described here because his images use celebrities and film stills, which we never use; we rebuild the same *mechanics* with the characters in this repo.
+
+## The 14 reference slides (described)
+
+1. **"Was geht Silvester?"**: a Y2K blonde in a white puffer with fur hood, oversized white sunglasses, hands on hips, roughly cut out and pasted onto a real Berlin S-Bahn platform. One blue iMessage bubble next to her head. That's it.
+2. **Same girl, rainy Berlin street at Rosenthaler Platz**, grey bubble: "Mach mal ne WhatsApp-Gruppe, aber ohne die Sabse". She is a recurring character.
+3. **"Me and the girls: 'We are not nosy at all' / Also us:"**: four women at a table, all side-eyeing in different directions, cut out into a real Berlin department-store food floor.
+4. **"KaDeWe is a spectrum"**: white background, one long arrow across the middle. Top end: a glam face, oyster, chauffeur car, champagne, luxury bag, grey bubble "I know the owners". Bottom end: a bleached-hair face, the same oyster, Lime bike, ankle boots, blue bubble "I know the bouncers". Objects are cut out, scattered, no grid.
+5. **"Heard you're having a dinner"**: white band on top with a bold italic quote; below, a huge close-up face with a knowing, slightly smug look filling the frame. The face IS the punchline.
+6. **"Same as always?"**: the same face again, new quote. Reusing a face makes it a running gag.
+7. **"Abort. He's a DJ at [bar] and trades crypto"**: girl on a flip phone, nervous bite-the-lip face, cut into a red graffiti club bathroom.
+8. **"Leaving the testing center like"**: four women strutting toward the camera, full confidence.
+9. **"Why should I get tested? My Jonas is such a loyal soul"**: plain portrait on white, naive look. The quote does the work.
+10. **No text**: a woman in a pink dress and sunglasses with a plaster on her arm strutting out of a real clinic room. Visual punchline only.
+11. **"Hallöchen"**: six cut-out heads on mismatched bodies in a real Berlin waiting room. Absurd, cheap, funny.
+12. **"4 types of headaches"**: the classic head diagram; the 4th head is fully red: "Any plans for New Year's Eve".
+13. **"Guten Tag. We'd like to get tested"**: three girls in front of a lit U-Bahn entrance at night.
+14. **A loud friend quote in caps on white, then a scene photo** with a small grey bubble: "Um... could you be a little quieter, please?"
+
+## The mechanics (copy these, not the images)
+
+- **One carousel/reel = one mini soap**: the gang plans something → goes to a real Berlin place → reaction → reveal. Slides follow each other like scenes.
+- **One joke per slide.** Text is a quote someone would really say (in "quotes") or a short iMessage bubble. Never an explanation, never a lesson.
+- **Faces act.** Side-eye, smug, nervous, naive, strutting. Choose the face first.
+- **Hyper-local**: real Berlin places as backgrounds (S-Bahn platform, Späti, club toilet, Altbau stairwell, KaDeWe, Warschauer, waiting room at the neurologist).
+- **Cheap cut-outs** pasted on full-bleed photos, visible edges, sizes slightly off. Same characters again and again, like a cast.
+- **Layouts**: (a) full-bleed photo + cut-out + 1-2 bubbles; (b) white band with bold italic quote on top + big face below; (c) white background "X is a spectrum" with scattered objects; (d) caption on top of a photo.
+- Text: Arimo Bold Italic, black on white or white with a thin dark outline on photos. iMessage bubbles grey (#e9e9eb, black text) and blue (#2f8cff, white text).
+
+## Our version: migraine
+
+The feeling: migraine can be easy. You lie in the room next door while they party, the triptan kicks in, you're back. Our gang treats migraine like gossip, not like a disease.
+
+Translate his mechanics, e.g.:
+- Blue bubble "Who's coming tonight?" → grey bubble "only if there's a dark room" (see `examples/good-hat-sunglasses-bubbles.png`).
+- "Neurologist waiting room": the whole cast in a real waiting room, "Hallöchen".
+- "Triptans are a spectrum": glam end vs. Späti end.
+- "Leaving the dark room like": taken already, but that energy.
+
+## Never (Lu rejected these)
+
+- The clean beige Headly style with the cute brain drawing for FUNNY or INFO posts. Ever.
+- Slogans and self-help lines ("migraine but make it Berlin", "I built an app for the worst version of me", "usually back after the triptan").
+- Lists of facts without faces. Explaining the joke.
