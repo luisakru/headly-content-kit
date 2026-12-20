@@ -24,3 +24,26 @@ Roughly cut-out characters and objects for collage posts.
 | `objects/coffee-mug.png` | own photo |
 | `objects/sunglasses-1.png` | own photo |
 | `objects/sunglasses-2.png` | own photo |
+
+## Backgrounds
+
+| File | Source |
+|---|---|
+| `backgrounds/waiting-room.jpg` | File:Waiting Alone (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Waiting_Alone_(Unsplash).jpg (CC0) |
+| `backgrounds/wedding.jpg` | File:Lets Live Here Forever (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Lets_Live_Here_Forever_(Unsplash).jpg (CC0) |
+| `backgrounds/bedroom.jpg` | File:Hotel bedroom windows (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Hotel_bedroom_windows_(Unsplash).jpg (CC0) |
+| `backgrounds/pharmacy.jpg` | File:Japan pt. 2 (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Japan_pt._2_(Unsplash).jpg (CC0) |
+| `backgrounds/airplane.jpg` | File:Airplane aisle during flight (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Airplane_aisle_during_flight_(Unsplash).jpg (CC0) |
+| `backgrounds/brunch-table.jpg` | File:Brunch (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Brunch_(Unsplash).jpg (CC0) |
+| `backgrounds/festival-crowd.jpg` | File:Looking into festival crowd (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Looking_into_festival_crowd_(Unsplash).jpg (CC0) |
+| `backgrounds/subway-platform.jpg` | File:15th street stop (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:15th_street_stop_(Unsplash).jpg (CC0) |
+| `backgrounds/street-night.jpg` | File:Bogotá city and street lights (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Bogot%C3%A1_city_and_street_lights_(Unsplash).jpg (CC0) |
+| `backgrounds/birthday-table.jpg` | File:Tiny bouquets at a birthday party (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Tiny_bouquets_at_a_birthday_party_(Unsplash).jpg (CC0) |
+| `backgrounds/restaurant-empty.jpg` | File:Alex Jones 2014-11-23 (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Alex_Jones_2014-11-23_(Unsplash).jpg (CC0) |
+| `backgrounds/restaurant-busy.jpg` | File:Chatting in a coffee shop (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Chatting_in_a_coffee_shop_(Unsplash).jpg (CC0) |
+| `backgrounds/fancy-venue.jpg` | File:Elegant entrance hall (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Elegant_entrance_hall_(Unsplash).jpg (CC0) |
+| `backgrounds/bar-drinks.jpg` | File:Interior of a restaurant (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Interior_of_a_restaurant_(Unsplash).jpg (CC0) |
+| `backgrounds/office-desk.jpg` | File:An office table and computers (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:An_office_table_and_computers_(Unsplash).jpg (CC0) |
+| `backgrounds/office-white.jpg` | File:Clean minimalist office (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Clean_minimalist_office_(Unsplash).jpg (CC0) |
+| `backgrounds/living-room.jpg` | File:Budapest Apartment (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Budapest_Apartment_(Unsplash).jpg (CC0) |
+| `backgrounds/living-room-cozy.jpg` | File:Furnished living room. (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Furnished_living_room._(Unsplash).jpg (CC0) |

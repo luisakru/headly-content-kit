@@ -4,6 +4,10 @@
 
 Reference: the Instagram account @dangarten (Berlin). Lu shared 14 of his slides. They are described here because his images use celebrities and film stills, which we never use; we rebuild the same *mechanics* with the characters in this repo.
 
+## Backgrounds: use these first (saves the slow photo search)
+
+`backgrounds/` in this repo (all CC0, 1600 px, sources in README.md): waiting-room, wedding, bedroom, pharmacy, airplane, brunch-table, festival-crowd, subway-platform, street-night, birthday-table, restaurant-empty, restaurant-busy, fancy-venue, bar-drinks, office-desk, office-white, living-room, living-room-cozy (all .jpg). Download with curl from the raw URL. Only search for a new photo if none fits; then free Unsplash photos work via `https://unsplash.com/s/photos/<query>?license=free` (WebFetch) and direct download from images.unsplash.com. Wikimedia often blocks.
+
 ## The 14 reference slides (described)
 
 1. **"Was geht Silvester?"**: a Y2K blonde in a white puffer with fur hood, oversized white sunglasses, hands on hips, roughly cut out and pasted onto a real Berlin S-Bahn platform. One blue iMessage bubble next to her head. That's it.
