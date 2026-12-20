@@ -1,5 +1,7 @@
 # What Lu wants: read this before every post
 
+> **IMPORTANT (overrides the prompt): Berlin is only the vibe, not the topic.** At most 1 in 10 posts is about Berlin, clubs, techno or Berghain. Most posts are universal migraine life that everyone gets: office, family dinner, Christmas, wedding, date, brunch, gym, holiday, flight, festival, birthday party, group chat, doctor's waiting room, pharmacy. Backgrounds are just fitting real places, not Berlin landmarks. Captions and hashtags without 'Berlin' by default.
+
 Reference: the Instagram account @dangarten (Berlin). Lu shared 14 of his slides. They are described here because his images use celebrities and film stills, which we never use; we rebuild the same *mechanics* with the characters in this repo.
 
 ## The 14 reference slides (described)
@@ -21,10 +23,10 @@ Reference: the Instagram account @dangarten (Berlin). Lu shared 14 of his slides
 
 ## The mechanics (copy these, not the images)
 
-- **One carousel/reel = one mini soap**: the gang plans something → goes to a real Berlin place → reaction → reveal. Slides follow each other like scenes.
+- **One carousel/reel = one mini soap**: the gang plans something → goes somewhere → reaction → reveal. Slides follow each other like scenes.
 - **One joke per slide.** Text is a quote someone would really say (in "quotes") or a short iMessage bubble. Never an explanation, never a lesson.
 - **Faces act.** Side-eye, smug, nervous, naive, strutting. Choose the face first.
-- **Hyper-local**: real Berlin places as backgrounds (S-Bahn platform, Späti, club toilet, Altbau stairwell, KaDeWe, Warschauer, waiting room at the neurologist).
+- **Specific places, not generic ones**: a real-looking office kitchen, the family dinner table, a wedding dancefloor, a pharmacy counter, the neurologist's waiting room, a plane seat. Specific beats generic, but it doesn't have to be Berlin.
 - **Cheap cut-outs** pasted on full-bleed photos, visible edges, sizes slightly off. Same characters again and again, like a cast.
 - **Layouts**: (a) full-bleed photo + cut-out + 1-2 bubbles; (b) white band with bold italic quote on top + big face below; (c) white background "X is a spectrum" with scattered objects; (d) caption on top of a photo.
 - Text: Arimo Bold Italic, black on white or white with a thin dark outline on photos. iMessage bubbles grey (#e9e9eb, black text) and blue (#2f8cff, white text).
