@@ -47,3 +47,9 @@ Roughly cut-out characters and objects for collage posts.
 | `backgrounds/office-white.jpg` | File:Clean minimalist office (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Clean_minimalist_office_(Unsplash).jpg (CC0) |
 | `backgrounds/living-room.jpg` | File:Budapest Apartment (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Budapest_Apartment_(Unsplash).jpg (CC0) |
 | `backgrounds/living-room-cozy.jpg` | File:Furnished living room. (Unsplash).jpg — https://commons.wikimedia.org/wiki/File:Furnished_living_room._(Unsplash).jpg (CC0) |
+
+## Backgrounds
+
+| File | Source |
+|---|---|
+

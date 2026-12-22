@@ -4,7 +4,23 @@
 
 Reference: the Instagram account @dangarten (Berlin). Lu shared 14 of his slides. They are described here because his images use celebrities and film stills, which we never use; we rebuild the same *mechanics* with the characters in this repo.
 
-## Backgrounds: use these first (saves the slow photo search)
+## Reel formats that work right now (research 2026-12-22)
+
+What gets views in migraine reels Lu follows: a hook that is a list or hot take ("13 migraine facts that would put non-migraine people in a coma": 417K), a real moving clip with one text line ("how bad is your migraine?" + me lying on the couch), "POV: your migraine", reacting to something. Static info slides get far less. So: prefer **real short video clips** (stock video or Lu's own phone clips, no face needed) with one bold line, 5–9 s, over slideshows. If slides, max 4 and fast.
+
+Formats to use (our versions; never use celebrity or film footage, only the format or the sound idea):
+- **Migraine Wrapped 2026** (until early Jan): Wrapped-style slides: "top location: the room next to the party", "most played: the fridge hum", "your migraine personality: the comeback girl".
+- **"Sorry I can't today, I'm SO busy"** + a calendar screenshot: 9:00 wake up with migraine, 9:05 take triptan, 10:30 back, 11:00 brunch like nothing happened.
+- **"How bad is your migraine?"** text on top, then a clip of someone flat on a sofa/floor, label "me".
+- **"Me 15 minutes before the migraine"**: a clip of someone weirdly overexcited or too productive.
+- **Copy-the-elf / floor flop**: "how I land in bed when the aura starts".
+- **"Locked in"**: "me locked in on finding the darkest room at the party".
+- **"December really said…"**: December = 6 parties, 3 family dinners, 1 migraine per event.
+- **NYE**: "23:58 lying in the bathroom / 00:03 triptan kicked in / 00:04 'happy new year!!'".
+- **"Why would I deceive you?" sound**: "it's just a little headache, I'm fine" while wearing sunglasses inside.
+- **Hot take hook**: "Unpopular opinion: leaving the party early is a flex."
+
+ (saves the slow photo search)
 
 `backgrounds/` in this repo (all CC0, 1600 px, sources in README.md): waiting-room, wedding, bedroom, pharmacy, airplane, brunch-table, festival-crowd, subway-platform, street-night, birthday-table, restaurant-empty, restaurant-busy, fancy-venue, bar-drinks, office-desk, office-white, living-room, living-room-cozy (all .jpg). Download with curl from the raw URL. Only search for a new photo if none fits; then free Unsplash photos work via `https://unsplash.com/s/photos/<query>?license=free` (WebFetch) and direct download from images.unsplash.com. Wikimedia often blocks.
 
