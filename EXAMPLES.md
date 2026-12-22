@@ -20,7 +20,30 @@ Formats to use (our versions; never use celebrity or film footage, only the form
 - **"Why would I deceive you?" sound**: "it's just a little headache, I'm fine" while wearing sunglasses inside.
 - **Hot take hook**: "Unpopular opinion: leaving the party early is a flex."
 
- (saves the slow photo search)
+## Classic memes: rebuild them, never copy them
+
+Everyone knows these layouts, which makes them instantly readable. Rebuild only the **layout and the joke structure** with kit cut-outs and backgrounds. Never use the original image, because they show real people, film stills or someone's art.
+
+- **They don't know** (one person alone in the corner of a party): "they don't know I have a triptan in my bag and 40 minutes of patience"
+- **No / Yes, two panels** (a character turning away, then pointing): no "just push through it" / yes "dark room, triptan, back before dessert"
+- **Distracted boyfriend** (a person looks back at something new): me → the dark room next door, while the party looks offended
+- **Two buttons, sweating**: "stay till 3am" / "be a functioning human tomorrow"
+- **Woman yelling at the cat** (side-eye-kitten!): friends "COME OUT TONIGHT" / me in sunglasses at the table
+- **Expanding brain, 4 levels**: drink water → dark room → triptan + ice pack → leave without saying bye, come back looking fabulous
+- **This is fine** (calm in chaos): me at brunch smiling while the aura starts
+- **Plan, 4 panels**: go to the wedding → dance → aura → aura (same image twice)
+- **Two identical people pointing at each other**: me and the coworker who also wears sunglasses indoors
+- **"Is this a …?"** (pointing at something flying): "is this a migraine?" at the flickering office light
+- **Starter pack** (collage of kit objects on white): migraine girlie starter pack: sunglasses, earplugs, ice pack, espresso, triptan blister, an excuse text
+- **Expectation vs reality**, **Nobody: / Me:**, **Tell me you have migraine without telling me**, **Tier list** (best places to have a migraine: hotel bathroom S, family Christmas D), **Weather forecast** (migraine forecast: 80% chance of leaving early)
+
+As a reel: one panel per 1–1.5 s with a zoom or pop-in, then the punchline frame held 2 s.
+
+## Lu's own clips (when they exist)
+
+If `clips/` exists in this repo, prefer a real clip from there (no face, 3–5 s) with one bold text line on top over any slideshow.
+
+## Backgrounds: use these first (saves the slow photo search)
 
 `backgrounds/` in this repo (all CC0, 1600 px, sources in README.md): waiting-room, wedding, bedroom, pharmacy, airplane, brunch-table, festival-crowd, subway-platform, street-night, birthday-table, restaurant-empty, restaurant-busy, fancy-venue, bar-drinks, office-desk, office-white, living-room, living-room-cozy (all .jpg). Download with curl from the raw URL. Only search for a new photo if none fits; then free Unsplash photos work via `https://unsplash.com/s/photos/<query>?license=free` (WebFetch) and direct download from images.unsplash.com. Wikimedia often blocks.
 
