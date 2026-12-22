@@ -20,9 +20,9 @@ Formats to use (our versions; never use celebrity or film footage, only the form
 - **"Why would I deceive you?" sound**: "it's just a little headache, I'm fine" while wearing sunglasses inside.
 - **Hot take hook**: "Unpopular opinion: leaving the party early is a flex."
 
-## Classic memes: rebuild them, never copy them
+## Classic memes: use the real templates
 
-Everyone knows these layouts, which makes them instantly readable. Rebuild only the **layout and the joke structure** with kit cut-outs and backgrounds. Never use the original image, because they show real people, film stills or someone's art.
+The original templates are in the private refs repo: `/home/user/headly-content-refs/meme-templates/` (28 classics, with panel layouts, migraine ideas and rules in its README.md). Read that README and use the templates directly in FUNNY and INFO posts. In APP posts (app CTA), rebuild the layout with kit characters instead. Ideas:
 
 - **They don't know** (one person alone in the corner of a party): "they don't know I have a triptan in my bag and 40 minutes of patience"
 - **No / Yes, two panels** (a character turning away, then pointing): no "just push through it" / yes "dark room, triptan, back before dessert"
