@@ -4,6 +4,28 @@
 
 Reference: the Instagram account @dangarten (Berlin). Lu shared 14 of his slides. They are described here because his images use celebrities and film stills, which we never use; we rebuild the same *mechanics* with the characters in this repo.
 
+## FORMAT ROTATION AND NO REPEATS (overrides the prompt's post types, 2026-12-24)
+
+Lu: "the schedule always makes the same posts". So:
+
+1. **Check history first.** Run `cd /home/user/headly-content-refs && git fetch -q origin '+refs/heads/*:refs/remotes/origin/*' && for b in $(git branch -r | grep post-); do git show $b:$(git ls-tree -r --name-only $b | grep post.md | tail -1) | head -6; done` and read the last 7 posts.
+2. **Pick today's format by rotation** (`day of year % 7`), skip forward if it was used in the last 3 posts:
+   0. single-image meme, MOVING (old painting / doll / pet / person on floor + one line)
+   1. classic meme template from `meme-templates/`, MOVING (panels pop in one by one)
+   2. selfie + neon one-liner carousel/reel (use Lu's photos when `lu-photos/` exists in the refs repo, else skip to 3)
+   3. label collage (funk style: one scene, everyone labelled "Name (age) status")
+   4. shareable list: bingo card, tier list, "which one are you", "tag the friend who"
+   5. kit collage mini-soap with bubbles (max once a week)
+   6. APP post (max once a week)
+3. **Never reuse** a kit character, background or meme template that appeared in the last 7 posts. The pug, the yellow diva and the hat girl are tired: don't use them before 2027-01-07.
+4. Never the timeline-soap structure ("18:00 … 19:45 … 21:00") twice in a row.
+
+## Moving memes: tools/animate.py
+
+Every reel MOVES now, no static slideshows. Use `tools/animate.py` from this repo (fonts bundled, needs Pillow + ffmpeg): describe the scene in JSON, it renders the mp4. Example: `examples/moving/big-light.json` → `big-light.mp4`.
+Available motion: layers enter with pop / slide-left / slide-right / slide-up / drop / fade and idle with wobble / bounce / float / shake; texts enter with pop / type (typewriter) / fade, styles caption / meme (Anton, white with black outline) / neon / bubble-grey / bubble-blue; background slow zoom (`kenburns`); `punch` = zoom hit + shake on the punchline.
+Recipe: hook text types in (0–1.5 s) → character slides/pops in → punchline object drops with a punch (around 3 s) → hold 2–3 s. 6–9 s total. For meme templates: template as background, labels pop in one by one, punch on the last one. Check 3 frames (start, punch, end) before sending.
+
 ## Our own numbers (2026-12-24)
 
 Reel views: Christmas bingo 143 · gift guide 109 · first intro reel 99 · doctor/APP reel 27 · beige reel 20 · "my migraine app has opinions" 16.

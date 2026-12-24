@@ -1,0 +1,14 @@
+{
+  "duration": 7,
+  "background": {"image": "../../backgrounds/living-room.jpg", "kenburns": 1.1},
+  "layers": [
+    {"image": "../../characters/side-eye-kitten.png", "x": 560, "y": 1250, "w": 700, "start": 0.2, "enter": "slide-up", "idle": "float"},
+    {"image": "../../objects/sunglasses-1.png", "x": 600, "y": 700, "w": 300, "rotate": -8, "start": 3.0, "enter": "drop", "idle": "none"}
+  ],
+  "texts": [
+    {"text": "someone turned on the big light", "x": 540, "y": 330, "w": 980, "size": 84, "style": "meme", "start": 0.0, "enter": "type"},
+    {"text": "me:", "x": 160, "y": 640, "size": 90, "style": "meme", "start": 1.6, "enter": "pop"},
+    {"text": "absolutely not.", "x": 760, "y": 1700, "w": 560, "size": 56, "style": "bubble-blue", "start": 3.4, "enter": "pop"}
+  ],
+  "punch": {"at": 3.0, "zoom": 1.12, "shake": true}
+}
