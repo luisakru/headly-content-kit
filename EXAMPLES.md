@@ -4,6 +4,16 @@
 
 Reference: the Instagram account @dangarten (Berlin). Lu shared 14 of his slides. They are described here because his images use celebrities and film stills, which we never use; we rebuild the same *mechanics* with the characters in this repo.
 
+## MOST IMPORTANT (2026-12-24): simple single-image memes
+
+Lu's favourites (look at every image in `/home/user/headly-content-refs/lu-likes/` first) are all **one image + one line**. Our multi-slide soaps are too complicated. From now on at least every second post is exactly that: one strong image that does the acting + one short line, as a 6–8 s reel (image held, slow zoom, text appears) and also as a single post.
+
+Image sources that work and are safe to post:
+- **Old paintings** (public domain, free to use): fainting women, dramatic poses, someone lying on a sofa → "the day after I pretend to function like a normal person".
+- **Doll photos** with dramatic faces, **cursed pet photos** (cat in bed next to blisters), **a person flat on the floor** (stock/CC0 or Lu's own clip).
+- Kit characters + meme templates from the refs repo.
+Lines: glam self-irony ("hot girls get constant migraines") or a tiny relatable truth ("me when the big light is on"). No explanation, no CTA on these, just the joke.
+
 ## Reel formats that work right now (research 2026-12-22)
 
 What gets views in migraine reels Lu follows: a hook that is a list or hot take ("13 migraine facts that would put non-migraine people in a coma": 417K), a real moving clip with one text line ("how bad is your migraine?" + me lying on the couch), "POV: your migraine", reacting to something. Static info slides get far less. So: prefer **real short video clips** (stock video or Lu's own phone clips, no face needed) with one bold line, 5–9 s, over slideshows. If slides, max 4 and fast.
