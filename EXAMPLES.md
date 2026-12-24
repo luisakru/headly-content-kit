@@ -5,6 +5,23 @@
 > 2. NEVER make a post whose topic or title was already made, even if the backlog has a dated entry for today. A dated backlog entry is only a suggestion, and only if not made yet. If Lu re-runs the task on the same day, make a COMPLETELY different post (different topic, format, characters).
 > 3. Pick the format with the FORMAT ROTATION below, not with FUNNY/INFO/APP.
 
+## THE HUMOR LU LIKES (most important section, 2026-12-24)
+
+Lu, after the "woman yelling at cat / 600 fairy lights" post: "this is more the humor I like" → pointing at `lu-likes/` in the refs repo. Look at every image there before writing anything. Our posts are still **written jokes** (setup → clever punchline, timestamps, wordplay, mini-stories). Lu's favourites work differently:
+
+1. **The picture is the joke.** Something absurd, dramatic or pathetic you get in half a second: a doll with a clamp on her head, a cat tucked into bed next to pill blisters, a messy doll in front of a fire, someone flat on the carpet, a fainting woman in an old painting, a glam cartoon lady in bed with sunglasses and a wine glass balanced on her head.
+2. **The caption only names the state.** Lowercase, deadpan, short, no punchline needed:
+   "me when the big light is on" · "the state you find me in when i have a migraine" · "me trying to function with a migraine" · "ppl that get migraines be like" · "the day after i pretend to function like a normal person"
+3. **Glam delusion / self-irony:** "hot girls get constant migraines" · "i may have migraines, but i'm still cute" · "date idea: i have a severe migraine attack and you take care of me" · "how i felt when my neurologist told me i'm not seeing people's auras, i'm just having migraines"
+4. **It may look bad.** The picture can show real suffering; the attitude stays unbothered, glam, a bit dramatic. No "back for dessert", no triptan-comeback happy ending, no lesson.
+5. **Never:** timestamps (18:00 … 21:00), clever wordplay, explaining, more than one joke, a story with beats, a CTA on these.
+
+**Images to use (all safe to post):** `paintings/` in this repo (public domain: Munch's Scream, Ophelia, Flaming June, Fuseli's Nightmare, Vermeer's maid asleep at the table, Hogarth's morning-after couple, Degas' absinthe café, Fragonard's swing, Lady of Shalott, Munch's Melancholy). More public-domain art: The Met's open-access API (`https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&q=...`, only `isPublicDomain: true`). Pets, dolls, people lying on floors/sofas: free Unsplash photos. Meme templates from the refs repo.
+
+**Ideas in this style:** Scream: "me when someone opens the curtains at 9am" · Ophelia: "just a little headache" · Vermeer maid asleep: "me at the christmas table after one (1) glass of wine" · Hogarth: "hosting with migraine" · Flaming June: "hot girl recovery era" · Fuseli's Nightmare: "aura starting at 3am" · Degas absinthe café: "me at my friend's birthday pretending i'm fine".
+
+**Ratio:** at least 4 of 7 posts are this style. As a reel: the image with a slow kenburns zoom, the line fades or types in, 6–8 s. Also deliver it as a single 4:5 image.
+
 > **IMPORTANT (overrides the prompt): Berlin is only the vibe, not the topic.** At most 1 in 10 posts is about Berlin, clubs, techno or Berghain. Most posts are universal migraine life that everyone gets: office, family dinner, Christmas, wedding, date, brunch, gym, holiday, flight, festival, birthday party, group chat, doctor's waiting room, pharmacy. Backgrounds are just fitting real places, not Berlin landmarks. Captions and hashtags without 'Berlin' by default.
 
 Reference: the Instagram account @dangarten (Berlin). Lu shared 14 of his slides. They are described here because his images use celebrities and film stills, which we never use; we rebuild the same *mechanics* with the characters in this repo.

@@ -53,3 +53,18 @@ Roughly cut-out characters and objects for collage posts.
 | File | Source |
 |---|---|
 
+
+## Paintings (public domain, free to post)
+
+| File | Source |
+|---|---|
+| `paintings/absinthe-cafe-degas.jpg` | File:Edgar Degas - In a Café - Google Art Project 2.jpg — https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg (Public domain) |
+| `paintings/scream-munch.jpg` | File:Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg — https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg (Public domain) |
+| `paintings/melancholy-munch.jpg` | File:Edvard Munch - Melancholy (1894).jpg — https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Melancholy_(1894).jpg (Public domain) |
+| `paintings/flaming-june-leighton.jpg` | File:Flaming June, by Frederic Lord Leighton (1830-1896).jpg — https://commons.wikimedia.org/wiki/File:Flaming_June,_by_Frederic_Lord_Leighton_(1830-1896).jpg (Public domain) |
+| `paintings/swing-fragonard.jpg` | File:Fragonard, The Swing.jpg — https://commons.wikimedia.org/wiki/File:Fragonard,_The_Swing.jpg (Public domain) |
+| `paintings/ophelia-millais.jpg` | File:John Everett Millais - Ophelia - Google Art Project.jpg — https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg (Public domain) |
+| `paintings/nightmare-fuseli.jpg` | File:John Henry Fuseli - The Nightmare.JPG — https://commons.wikimedia.org/wiki/File:John_Henry_Fuseli_-_The_Nightmare.JPG (Public domain) |
+| `paintings/lady-of-shalott-waterhouse.jpg` | File:John William Waterhouse - The Lady of Shalott - Google Art Project edit.jpg — https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project_edit.jpg (Public domain) |
+| `paintings/maid-asleep-vermeer.jpg` | File:A Maid Asleep MET DP355525.jpg — https://commons.wikimedia.org/wiki/File:A_Maid_Asleep_MET_DP355525.jpg (CC0) |
+| `paintings/morning-after-hogarth.jpg` | File:William Hogarth - Marriage A-la-Mode 2 The Tête à Tête.jpg — https://commons.wikimedia.org/wiki/File:William_Hogarth_-_Marriage_A-la-Mode_2_The_T%C3%AAte_%C3%A0_T%C3%AAte.jpg (Public domain) |
