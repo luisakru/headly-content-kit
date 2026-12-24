@@ -1,5 +1,10 @@
 # What Lu wants: read this before every post
 
+> **STOP. READ FIRST (overrides the prompt's "PICK TODAY'S POST" and the IDEA BACKLOG dates):**
+> 1. List every post already made: `cd /home/user/headly-content-refs && git fetch -q origin '+refs/heads/*:refs/remotes/origin/*' && git branch -r | grep post-` and read the title of each post.md on those branches.
+> 2. NEVER make a post whose topic or title was already made, even if the backlog has a dated entry for today. A dated backlog entry is only a suggestion, and only if not made yet. If Lu re-runs the task on the same day, make a COMPLETELY different post (different topic, format, characters).
+> 3. Pick the format with the FORMAT ROTATION below, not with FUNNY/INFO/APP.
+
 > **IMPORTANT (overrides the prompt): Berlin is only the vibe, not the topic.** At most 1 in 10 posts is about Berlin, clubs, techno or Berghain. Most posts are universal migraine life that everyone gets: office, family dinner, Christmas, wedding, date, brunch, gym, holiday, flight, festival, birthday party, group chat, doctor's waiting room, pharmacy. Backgrounds are just fitting real places, not Berlin landmarks. Captions and hashtags without 'Berlin' by default.
 
 Reference: the Instagram account @dangarten (Berlin). Lu shared 14 of his slides. They are described here because his images use celebrities and film stills, which we never use; we rebuild the same *mechanics* with the characters in this repo.
