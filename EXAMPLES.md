@@ -4,6 +4,11 @@
 
 Reference: the Instagram account @dangarten (Berlin). Lu shared 14 of his slides. They are described here because his images use celebrities and film stills, which we never use; we rebuild the same *mechanics* with the characters in this repo.
 
+## Our own numbers (2026-12-24)
+
+Reel views: Christmas bingo 143 · gift guide 109 · first intro reel 99 · doctor/APP reel 27 · beige reel 20 · "my migraine app has opinions" 16.
+→ Posts people want to **send to a friend** win (bingo, seasonal list). Posts about the app flop. So: max 1 in 7 posts is about the app. Everything else is relatable, shareable and seasonal, with no app mention except the bio link. More "send this to …" formats: bingo cards, "tag the friend who…", "which one are you", tier lists, "normal Christmas table" label collages (see `lu-likes/README.md`).
+
 ## MOST IMPORTANT (2026-12-24): simple single-image memes
 
 Lu's favourites (look at every image in `/home/user/headly-content-refs/lu-likes/` first) are all **one image + one line**. Our multi-slide soaps are too complicated. From now on at least every second post is exactly that: one strong image that does the acting + one short line, as a 6–8 s reel (image held, slow zoom, text appears) and also as a single post.
