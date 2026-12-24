@@ -31,14 +31,15 @@ Reference: the Instagram account @dangarten (Berlin). Lu shared 14 of his slides
 Lu: "the schedule always makes the same posts". So:
 
 1. **Check history first.** Run `cd /home/user/headly-content-refs && git fetch -q origin '+refs/heads/*:refs/remotes/origin/*' && for b in $(git branch -r | grep post-); do git show $b:$(git ls-tree -r --name-only $b | grep post.md | tail -1) | head -6; done` and read the last 7 posts.
-2. **Pick today's format by rotation** (`day of year % 7`), skip forward if it was used in the last 3 posts:
-   0. single-image meme, MOVING (old painting / doll / pet / person on floor + one line)
-   1. classic meme template from `meme-templates/`, MOVING (panels pop in one by one)
-   2. selfie + neon one-liner carousel/reel (use Lu's photos when `lu-photos/` exists in the refs repo, else skip to 3)
-   3. label collage (funk style: one scene, everyone labelled "Name (age) status")
+2. **Pick today's format by rotation** (`day of year % 7`), skip forward if it was used in the last 2 posts. Slots 0–3 are ALL in the style of "THE HUMOR LU LIKES" (one image + one deadpan line):
+   0. old painting + line (`paintings/` or Met open access)
+   1. absurd photo + line: pet in bed, doll, person flat on the floor/sofa (free Unsplash)
+   2. classic meme template + one line (`meme-templates/`)
+   3. selfie + neon one-liner (Lu's photos when `lu-photos/` exists, else do slot 0 or 1 again)
    4. shareable list: bingo card, tier list, "which one are you", "tag the friend who"
-   5. kit collage mini-soap with bubbles (max once a week)
-   6. APP post (max once a week)
+   5. label collage (funk style) or kit collage with bubbles
+   6. APP post
+   If you can't get a photo for slot 1 (network), use slot 0 with a painting from `paintings/` – never fall back to a collage.
 3. **Never reuse** a kit character, background or meme template that appeared in the last 7 posts. The pug, the yellow diva and the hat girl are tired: don't use them before 2027-01-07.
 4. Never the timeline-soap structure ("18:00 … 19:45 … 21:00") twice in a row.
 
