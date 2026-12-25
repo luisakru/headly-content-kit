@@ -5,6 +5,33 @@
 > 2. NEVER make a post whose topic or title was already made, even if the backlog has a dated entry for today. A dated backlog entry is only a suggestion, and only if not made yet. If Lu re-runs the task on the same day, make a COMPLETELY different post (different topic, format, characters).
 > 3. Pick the format with the FORMAT ROTATION below, not with FUNNY/INFO/APP.
 
+## NEW STRATEGY (2026-12-25, overrides everything below where it conflicts)
+
+**Instagram: ONLY reels.** Carousels/stills only as an extra for TikTok photo mode, never instead of the reel. The current meme style stays, but only for about 2 of 7 posts.
+
+**Goal: more interesting posts.** People should learn something, feel seen, or send it to friends and family. Lu's references (study them, never copy):
+- A gift-guide flat lay: real product photos on a cream background, elegant serif headline ("If my neurologist were Santa"). 2.5K likes, people ask for links.
+- A mirror selfie (the phone hides the face!) with a small text line in the middle, then product photos ("christmas gifts for someone with chronic migraine"). Soft, personal, "migraine girlies".
+- A mirror selfie with sunglasses, product cut-outs floating around her, serif + bold headline ("stocking stuffers for the girls with flight anxiety"), "Comment LINK" → 166 comments.
+- A moody real video (train window, grey day) with a small centred quote and a calm song; a "you're seen" message ("showing up on the hard days WAS the accomplishment"). 51 reposts, 42 shares.
+
+**The 7-slot rotation (replaces the old one):**
+0. **SEEN**: moody real clip/photo (window, bed, night street, train) + small soft text, 2 lines max. "to the girl who left the party early again: you didn't miss your life. you chose tomorrow." Example: `examples/moving/seen.mp4` (styles `soft` + `serif`).
+1. **LEARN**: one surprising migraine fact or myth vs truth, plainly told, from the FACTS list. "things i wish someone told me at 11", "migraine is not a headache: 5 things that happen instead".
+2. **FOR FRIENDS & FAMILY**: shareable. "how to actually help a friend with a migraine", "what not to say", "what i mean when i say 'i'm fine'". Hook: "send this to the friend who…".
+3. **SITUATIONS**: one real situation and what actually helps: migraine at work / at a wedding / on a flight / on a date / at a festival / on Christmas. Mirror-selfie or flat-lay style with cut-out objects + serif headline. Comment keyword works great here.
+4. **HUMOR**: one image + one deadpan line (see THE HUMOR LU LIKES).
+5. **USEFUL / FLAT LAY**: "what's in my migraine bag", "my dark-room setup", gift guide, "3 things that make a migraine day easier". Real products as cut-outs on cream, serif headline. No brands named as recommendations, no medication brands.
+6. **HUMOR or APP** (APP max every second week).
+
+**Look:** soft and aesthetic beats loud. Real photos (Lu's from `lu-photos/` in the refs repo first), muted colours, slight grain, lowercase small text in the middle (`soft`) or an elegant serif headline (`serif`). Calm trending sound suggestion. No Anton/Impact except in HUMOR posts.
+
+**Hooks that work (adapt to migraine):** "the truth no one tells you about…", "i wish someone told me this before…", "if you're new to migraine, you need to hear this", "the myth about migraine that keeps people stuck", "you're probably doing ___ wrong", "no one told me ___ would be this hard". Interactive ideas: swipe-to-reveal (blurred first frame), "hold the dots", comment keyword.
+
+**Tone for these:** warm, honest, short, still dry. No toxic positivity, no "warrior", no medical advice; facts only from the FACTS list or well-known sources.
+
+**📸 DAILY PHOTO HOMEWORK (every run, at the end of the final message):** one concrete photo or 5-second clip Lu should take today for a FUTURE post, in German, e.g. "Spiegel-Selfie mit Handy vorm Gesicht und Sonnenbrille, im Mantel, Tageslicht" or "5 s Clip: Regen am Fenster, Handy hochkant". Faceless is fine; the phone covering the face in a mirror selfie is the default pose. Say which future post it's for. Check older post.md files and never repeat a homework. Write it into post.md too (line `Homework:`). Lu puts the photos in iCloud; they get uploaded to `lu-photos/` in the refs repo with a description in `lu-photos/README.md`. Use them as soon as they exist.
+
 ## THE HUMOR LU LIKES (most important section, 2026-12-24)
 
 Lu, after the "woman yelling at cat / 600 fairy lights" post: "this is more the humor I like" → pointing at `lu-likes/` in the refs repo. Look at every image there before writing anything. Our posts are still **written jokes** (setup → clever punchline, timestamps, wordplay, mini-stories). Lu's favourites work differently:

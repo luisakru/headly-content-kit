@@ -1,1 +1,1 @@
-fonts: Arimo (Apache 2.0), Anton and Nunito (SIL OFL 1.1), from Google Fonts.
+fonts: Arimo (Apache 2.0), Anton, Nunito and Instrument Serif (SIL OFL 1.1), from Google Fonts.

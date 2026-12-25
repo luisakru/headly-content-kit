@@ -1,0 +1,5 @@
+{"duration": 6, "background": {"image": "../../backgrounds/street-night.jpg", "kenburns": 1.08},
+ "texts": [
+  {"text": "to the girl who left the party early again:", "x": 540, "y": 860, "w": 760, "size": 46, "style": "soft", "start": 0.3, "enter": "fade"},
+  {"text": "you didn't miss your life.\nyou chose tomorrow.", "x": 540, "y": 1010, "w": 820, "size": 60, "style": "serif", "start": 2.2, "enter": "fade"}
+ ]}

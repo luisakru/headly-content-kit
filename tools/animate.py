@@ -85,7 +85,8 @@ def render_text(t, visible_chars=None):
         d.rounded_rectangle([0, 0, W - 1, H - 1], radius=min(44, H // 2), fill=bg)
         fill = (0, 0, 0) if style == "bubble-grey" else (255, 255, 255)
     else:
-        fill = t.get("color", {"caption": "#111111", "meme": "#ffffff", "neon": "#39ff14", "plain": "#111111"}.get(style, "#111"))
+        fill = t.get("color", {"caption": "#111111", "meme": "#ffffff", "neon": "#39ff14", "plain": "#111111",
+                               "soft": "#ffffff", "serif": "#ffffff"}.get(style, "#111"))
     align = t.get("align", "left" if style.startswith("bubble") else "center")
     for i, l in enumerate(shown):
         lw = d.textlength(lines[i], font=f)
@@ -93,6 +94,9 @@ def render_text(t, visible_chars=None):
         y = pad + i * lh
         if style == "meme":
             d.text((x, y), l, font=f, fill=fill, stroke_width=max(3, size // 12), stroke_fill="black")
+        elif style in ("soft", "serif"):
+            d.text((x + 2, y + 3), l, font=f, fill=(0, 0, 0, 110))
+            d.text((x, y), l, font=f, fill=fill)
         elif style == "caption" and t.get("outline"):
             d.text((x, y), l, font=f, fill=fill, stroke_width=max(3, size // 14), stroke_fill=t["outline"])
         else:
