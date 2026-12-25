@@ -5,6 +5,56 @@
 > 2. NEVER make a post whose topic or title was already made, even if the backlog has a dated entry for today. A dated backlog entry is only a suggestion, and only if not made yet. If Lu re-runs the task on the same day, make a COMPLETELY different post (different topic, format, characters).
 > 3. Pick the format with the FORMAT ROTATION below, not with FUNNY/INFO/APP.
 
+## CONTENT LOG (memory between runs, read it FIRST, update it ALWAYS)
+
+The refs repo has a branch `claude/content-log` with three files. Get them with:
+`cd /home/user/headly-content-refs && git fetch -q origin claude/content-log && git worktree add -q /tmp/log origin/claude/content-log 2>/dev/null; cat /tmp/log/made.md /tmp/log/posted.md /tmp/log/learnings.md`
+- `made.md`: every post the schedule ever made. Never repeat a topic, title, hook, character, image or template from the last 14 lines.
+- `posted.md`: what Lu actually posted, with numbers. More of what got views and shares.
+- `learnings.md`: Lu's feedback. It overrides this file where it conflicts.
+
+**After making the post**, append one line to the top of the list in made.md and push:
+`cd /tmp/log && git checkout -q -B claude/content-log && <edit> && git commit -qam "log: <title>" && git push -q origin claude/content-log`
+
+**When Lu writes in this chat later** (often from the phone, days later):
+- "gepostet" / "posted" / a screenshot of the post → add a line to posted.md (date, platform, title, numbers if given).
+- A screenshot of insights or numbers → write the numbers into posted.md.
+- Any opinion ("gefällt mir", "zu cringe", "mehr davon", a screenshot of someone else's post she likes) → add a short dated line to learnings.md saying what to do more or less of.
+- Then push and answer in one German sentence what you saved.
+
+**The examples in this file are illustrations, not templates.** Never reuse their wording or exact idea. Pick a fresh topic from the TOPIC BANK below, adapt it, and check made.md.
+
+## TOPIC BANK (from a creator's list of 200 reel ideas, adapted to migraine; pick one not in made.md)
+
+Hooks: "the truth no one tells you about migraine" · "if you're new to migraine, you need to hear this" · "i made this mistake for years, don't" · "this small change made my migraine days easier" · "you're probably doing ___ wrong" · "i wish someone told me this at 11" · "the advice i ignored for years" · "the myth about migraine that keeps people stuck" · "no one told me ___ would be this hard" · "why i almost gave up on ___ (but didn't)" · "i tried 3 things for ___, this is what actually helped"
+
+Topics:
+- the 4 phases of a migraine (most people only know the pain one)
+- prodrome signs: yawning, cravings, stiff neck, the day before
+- the migraine hangover (postdrome) is real
+- aura without headache exists
+- migraine is the 2nd biggest cause of disability worldwide
+- why "just take a painkiller" doesn't work like that
+- why dark, quiet and cold help
+- what i mean when i say "i'm fine"
+- what not to say to someone with migraine (and what to say instead)
+- how to help a friend mid-migraine: 5 small things
+- the guilt of cancelling plans
+- explaining migraine at work / to a new boss
+- migraine on a first date / at a wedding / at a festival / on a flight / on holiday / at christmas
+- my migraine bag / my dark-room setup / my 10-minute "it's starting" routine
+- the lazy way i track my migraine days (and why it helps at the doctor)
+- 3 questions to ask your doctor
+- weather, sleep, hormones, skipped meals: the triggers nobody believes
+- chocolate craving is a symptom, not the cause
+- "you don't look sick": invisible illness
+- things that are harder with migraine that nobody sees
+- small wins: what a good migraine year looks like
+- for partners: what actually helps
+- light sensitivity in a world of LED and screens
+- why migraine is more common in women (hormones)
+- the first migraine i remember
+
 ## NEW STRATEGY (2026-12-25, overrides everything below where it conflicts)
 
 **Instagram: ONLY reels.** Carousels/stills only as an extra for TikTok photo mode, never instead of the reel. The current meme style stays, but only for about 2 of 7 posts.
