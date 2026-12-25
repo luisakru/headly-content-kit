@@ -26,7 +26,7 @@ The refs repo has a branch `claude/content-log` with three files. Get them with:
 
 ## TOPIC BANK (from a creator's list of 200 reel ideas, adapted to migraine; pick one not in made.md)
 
-Hooks: "the truth no one tells you about migraine" · "if you're new to migraine, you need to hear this" · "i made this mistake for years, don't" · "this small change made my migraine days easier" · "you're probably doing ___ wrong" · "i wish someone told me this at 11" · "the advice i ignored for years" · "the myth about migraine that keeps people stuck" · "no one told me ___ would be this hard" · "why i almost gave up on ___ (but didn't)" · "i tried 3 things for ___, this is what actually helped"
+Hooks: "the truth no one tells you about migraine" · "if you're new to migraine, you need to hear this" · "i made this mistake for years, don't" · "this small change made my migraine days easier" · "you're probably doing ___ wrong" · "i wish someone told me this at 11" · "the advice i ignored for years" · "the myth about migraine that keeps people stuck" · "no one told me ___ would be this hard" · "why i almost gave up on ___ (but didn't)" · "i tried 3 things for ___, this is what actually helped" · storytelling (human side): "when my migraines started, i had no idea what was happening" · "i used to think cancelling was weak, now i see it as self-care" · "the hardest lesson about migraine (not what people think)" · "no one talks about how lonely migraine can feel" · "what real progress with migraine actually looks like" · "why i stopped trying to be the perfect friend/colleague" · "what i tell myself on a bad migraine day" · "how migraine changed how i see rest"
 
 Topics:
 - the 4 phases of a migraine (most people only know the pain one)
